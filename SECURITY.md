@@ -35,11 +35,12 @@ In the details, please include:
 
 - the checkdmarc-web-frontend version you tested, which should be the latest
   release
-- the affected page, route, or template
+- the affected page, route, template, or other file
 - what happens, and what you expected to happen
 
 For the proof of concept, give the smallest input that shows the problem: a
-domain name, the DNS records it serves, or a request to the site.
+domain name, the DNS records it serves, or a request to a copy of the app
+you run.
 
 ## What happens next
 
